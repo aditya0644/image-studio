@@ -1,0 +1,5 @@
+{
+  "name": "Copy of AI Image Studio",
+  "description": "An all-in-one application to generate, edit, and animate images using the power of Google's Gemini and Imagen models. Create stunning visuals from text, enhance existing photos with smart editing, and bring your images to life with Veo-powered animations.",
+  "requestFramePermissions": []
+}
